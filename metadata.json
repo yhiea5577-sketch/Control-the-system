@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS AI",
+  "description": "مساعد أندرويد ذكي وعائم يدعم التحكم الصوتي العربي والإنجليزي، الأتمتة الذاتية، التحليل المحلي للشاشة دون رفع تلقائي، تحكم لمسي حتى 7 نقاط ووضع ألعاب متكامل ومزوّدي ذكاء متعددين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

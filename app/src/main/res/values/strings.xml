@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">NEXUS AI</string>
+    <string name="accessibility_service_label">وكيل NEXUS AI الذاتي</string>
+    <string name="accessibility_service_description">يسمح لـ NEXUS AI بقراءة عناصر الشاشة محلياً وتنفيذ النقر والتمرير والكتابة وإيماءات اللمس المتعددة حتى 7 نقاط فقط أثناء المهام المصرح بها مع إمكانية الإيقاف الطارئ الفوري.</string>
+    <string name="overlay_channel_name">مساعد NEXUS AI العائم</string>
+    <string name="overlay_channel_desc">إشعار دائم أثناء تشغيل المساعد العائم وأدوات اللمس المتعدد</string>
+    <string name="overlay_notif_title">NEXUS AI نشط</string>
+    <string name="overlay_notif_text">المساعد العائم جاهز — انقر للإيقاف الطارئ أو التحكم</string>
+    <string name="capture_channel_name">تحليل الشاشة المحلي</string>
+    <string name="capture_channel_desc">يعمل محلياً فقط دون رفع اللقطات تلقائياً</string>
+    <string name="action_emergency_stop">إيقاف طارئ</string>
+</resources>
