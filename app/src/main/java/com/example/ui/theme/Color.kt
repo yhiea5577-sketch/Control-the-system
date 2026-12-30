@@ -2,43 +2,36 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Obsidian Command Center Palette
-val ObsidianVoid = Color(0xFF070B12)
-val ObsidianSurface = Color(0xFF0D1420)
-val ObsidianCard = Color(0xFF121C2D)
-val ObsidianCardElevated = Color(0xFF18253A)
-val ObsidianBorder = Color(0xFF22334D)
-val ObsidianBorderSubtle = Color(0xFF19263B)
+val SoapPureWhite = Color(0xFFFFFFFF)
+val SoapPearlBlue = Color(0xFFF2F7FE)
+val SoapPearlTint = Color(0xFFEAF2FD)
+val SoapSurfaceSoft = Color(0xFFF8FBFF)
+val SoapBorder = Color(0xFFE4ECF7)
+val SoapBorderStrong = Color(0xFFD2E0F2)
 
-// Accent Tokens
-val CyberCyan = Color(0xFF22D3EE)
-val CyberCyanDark = Color(0xFF0891B2)
-val CyberCyanSoft = Color(0xFF0B2E38)
+val SoapPrimary = Color(0xFF3B82F6)
+val SoapPrimaryDeep = Color(0xFF2563EB)
+val SoapPrimarySoft = Color(0xFFEFF6FF)
+val SoapPrimaryGlow = Color(0xFF60A5FA)
 
-val NeuralViolet = Color(0xFF8B5CF6)
-val NeuralVioletSoft = Color(0xFF211740)
+val SoapInk = Color(0xFF0F172A)
+val SoapInkSecondary = Color(0xFF475569)
+val SoapInkMuted = Color(0xFF64748B)
 
-val SilentAmber = Color(0xFFF59E0B)
-val SilentAmberSoft = Color(0xFF332308)
+val SoapSuccess = Color(0xFF10B981)
+val SoapSuccessSoft = Color(0xFFECFDF5)
+val SoapSuccessBorder = Color(0xFFA7F3D0)
+val SoapSuccessInk = Color(0xFF065F46)
 
-val VerifiedEmerald = Color(0xFF10B981)
-val VerifiedEmeraldSoft = Color(0xFF092A21)
+val SoapWarning = Color(0xFFD97706)
+val SoapWarningSoft = Color(0xFFFFFBEB)
+val SoapWarningBorder = Color(0xFFFDE68A)
+val SoapWarningInk = Color(0xFF92400E)
 
-val EmergencyCrimson = Color(0xFFEF4444)
-val EmergencyCrimsonSoft = Color(0xFF361216)
+val SoapDanger = Color(0xFFEF4444)
+val SoapDangerSoft = Color(0xFFFEF2F2)
+val SoapDangerBorder = Color(0xFFFECACA)
+val SoapDangerInk = Color(0xFF991B1B)
 
-// Text Tokens
-val TextPrimary = Color(0xFFF1F5F9)
-val TextSecondary = Color(0xFF94A3B8)
-val TextMuted = Color(0xFF64748B)
-
-// Seven-Finger Subtle Pointer Palette
-val PointerColors = listOf(
-    Color(0xFF22D3EE), // 1: Cyan
-    Color(0xFFA78BFA), // 2: Violet
-    Color(0xFF34D399), // 3: Emerald
-    Color(0xFFFBBF24), // 4: Amber
-    Color(0xFFFB7185), // 5: Rose
-    Color(0xFF38BDF8), // 6: Sky
-    Color(0xFF2DD4BF), // 7: Teal
-)
+val SoapShadowAmbient = Color(0x1F3B82F6)
+val SoapShadowSpot = Color(0x181E3A8A)

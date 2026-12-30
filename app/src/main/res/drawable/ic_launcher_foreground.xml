@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/ic_nexus_fg"
+        android:drawable="@drawable/ic_skyagent_fg_1798645178324"
         android:gravity="center" />
 </layer-list>

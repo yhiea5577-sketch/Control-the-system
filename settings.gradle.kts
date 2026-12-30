@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "NEXUS AI"
+rootProject.name = "SkyAgent"
 
 include(":app")

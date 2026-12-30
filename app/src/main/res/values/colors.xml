@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="soap_white">#FFFFFFFF</color>
+    <color name="soap_pearl_blue">#FFF2F7FE</color>
+    <color name="soap_border">#FFE4ECF7</color>
+    <color name="soap_primary">#FF3B82F6</color>
+    <color name="soap_primary_dark">#FF2563EB</color>
+    <color name="soap_ink">#FF0F172A</color>
+    <color name="soap_muted">#FF64748B</color>
+    <color name="soap_success">#FF10B981</color>
+    <color name="soap_danger">#FFEF4444</color>
 </resources>

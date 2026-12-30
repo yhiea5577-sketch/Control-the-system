@@ -1,12 +1,12 @@
 <resources>
-    <string name="app_name">NEXUS AI</string>
-    <string name="accessibility_service_label">وكيل NEXUS AI الذاتي</string>
-    <string name="accessibility_service_description">يسمح لـ NEXUS AI بقراءة عناصر الشاشة محلياً وتنفيذ النقر والتمرير والكتابة وإيماءات اللمس المتعددة حتى 7 نقاط فقط أثناء المهام المصرح بها مع إمكانية الإيقاف الطارئ الفوري.</string>
-    <string name="overlay_channel_name">مساعد NEXUS AI العائم</string>
-    <string name="overlay_channel_desc">إشعار دائم أثناء تشغيل المساعد العائم وأدوات اللمس المتعدد</string>
-    <string name="overlay_notif_title">NEXUS AI نشط</string>
-    <string name="overlay_notif_text">المساعد العائم جاهز — انقر للإيقاف الطارئ أو التحكم</string>
-    <string name="capture_channel_name">تحليل الشاشة المحلي</string>
-    <string name="capture_channel_desc">يعمل محلياً فقط دون رفع اللقطات تلقائياً</string>
+    <string name="app_name">SkyAgent</string>
+    <string name="app_display_name">سكاي أجنت</string>
+    <string name="accessibility_service_label">وكيل سكاي أجنت (SkyAgent)</string>
+    <string name="accessibility_service_description">يسمح لسكاي أجنت بقراءة شجرة عناصر الشاشة وتنفيذ النقر والتمرير والكتابة والتنقل بناءً على أمرك الصوتي أو النصي فقط، مع دعم التأكيد المسبق وقائمة التطبيقات المحمية والإيقاف الطارئ الفوري.</string>
+    <string name="overlay_channel_name">القائمة الصوتية العائمة</string>
+    <string name="overlay_channel_desc">إشعار مستمر أثناء عمل القائمة العائمة لسكاي أجنت فوق التطبيقات</string>
+    <string name="overlay_notif_title">سكاي أجنت نشط</string>
+    <string name="overlay_notif_text">القائمة العائمة جاهزة — انقر للإيقاف الطارئ أو فتح التطبيق</string>
     <string name="action_emergency_stop">إيقاف طارئ</string>
+    <string name="action_open_app">فتح التطبيق</string>
 </resources>
